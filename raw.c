@@ -3,6 +3,7 @@
  *
  * SPDX-License-Identifier: GPL-2.0-or-later
  */
+/* TEST COMMENT: custom build verification */
 #include "debug.h"
 #include "raw.h"
 #include "command.h"
